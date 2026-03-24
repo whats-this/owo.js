@@ -47,3 +47,7 @@ owo.shorten("http://whats-th.is/")
 # License
 
 A copy of the MIT license can be found in `LICENSE.md`.
+
+## Links
+
+[![Hypercommit](https://img.shields.io/badge/Hypercommit-DB2475)](https://hypercommit.com/owo-js)
